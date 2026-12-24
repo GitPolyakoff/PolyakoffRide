@@ -1,0 +1,8 @@
+.vs/
+build/
+*.user
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
