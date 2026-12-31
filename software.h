@@ -7,7 +7,7 @@
 
 
 struct Display{
-    static constexpr int W=344,H=260,header=26;
+    static constexpr int W=344,H=424,header=26;
     HWND hwnd=nullptr;
     unsigned char* atlas=nullptr;
     int aw=0,ah=0;

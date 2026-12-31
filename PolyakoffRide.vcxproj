@@ -44,6 +44,7 @@
     <ClCompile Include="vendor\imgui\imgui_tables.cpp" />
     <ClCompile Include="vendor\imgui\imgui_widgets.cpp" />
     <ClInclude Include="signals.h" />
+    <ClInclude Include="suspension.h" />
     <ClInclude Include="software.h" />
     <ResourceCompile Include="notices.rc" />
     <None Include="README.md" />
